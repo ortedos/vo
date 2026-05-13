@@ -1,0 +1,13 @@
+- самостоятельный HTML-файл
+- публичная / закрытая зона не смешиваются
+- hero только на главной
+- guest-header и LK-layout отдельно
+- Bootstrap 5.3
+- vr-* классы
+- без SPA
+- accessibility
+- формы с name/id/label
+- UI states
+- README
+- prototype-only элементы
+- подготовка к Bitrix-компонентам
