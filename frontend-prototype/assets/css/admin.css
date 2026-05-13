@@ -1,0 +1,30 @@
+/* VoiceRoom admin cabinet P2 layer */
+.vr-admin-shell-note{border:1px solid rgba(79,70,229,.22);background:#eef2ff;border-radius:16px;padding:14px;color:#3730a3}
+.vr-admin-page-head{display:grid;grid-template-columns:minmax(0,1fr)auto;gap:16px;align-items:start;margin-bottom:20px}
+.vr-admin-page-head__actions{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+.vr-admin-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:18px}
+.vr-admin-metric{border:1px solid var(--vr-color-border);border-radius:18px;background:#fff;padding:16px;box-shadow:var(--vr-shadow-soft)}
+.vr-admin-metric strong{display:block;font-size:28px;line-height:1;font-weight:950;letter-spacing:-.04em}
+.vr-admin-metric span{font-size:13px;color:var(--vr-color-muted);font-weight:700}
+.vr-admin-grid{display:grid;grid-template-columns:minmax(0,1fr)340px;gap:18px;align-items:start}
+.vr-admin-grid--wide{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+.vr-admin-stack{display:grid;gap:14px}
+.vr-admin-subnav{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 22px}
+.vr-admin-subnav a{border:1px solid var(--vr-color-border);border-radius:999px;padding:8px 12px;background:#fff;color:var(--vr-color-muted);font-weight:750;font-size:14px;text-decoration:none}
+.vr-admin-subnav a.is-active{background:#eef2ff;border-color:rgba(79,70,229,.3);color:var(--vr-color-primary)}
+.vr-admin-filter{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:end;margin-bottom:18px}
+.vr-admin-table-wrap{overflow:auto;border:1px solid var(--vr-color-border);border-radius:18px;background:#fff;box-shadow:var(--vr-shadow-soft)}
+.vr-admin-table{width:100%;min-width:920px;border-collapse:separate;border-spacing:0}
+.vr-admin-table th,.vr-admin-table td{padding:14px 16px;border-bottom:1px solid var(--vr-color-border);vertical-align:middle}
+.vr-admin-table th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--vr-color-muted);background:#f8fafc}
+.vr-admin-table tr:last-child td{border-bottom:0}
+.vr-admin-row-actions{display:flex;gap:8px;flex-wrap:wrap}
+.vr-admin-log-row{display:grid;grid-template-columns:140px minmax(0,1fr)180px;gap:12px;align-items:start;border:1px solid var(--vr-color-border);border-radius:16px;background:#fff;padding:14px}
+.vr-admin-log-row code{background:#f1f5f9;border-radius:8px;padding:3px 6px;color:#334155}
+.vr-admin-permission-card{border:1px dashed #cbd5e1;border-radius:16px;background:#f8fafc;padding:14px}
+.vr-admin-danger{border-color:#fecaca;background:#fff7f7}
+.vr-admin-form-inline{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:end}
+.vr-admin-separator{height:1px;background:var(--vr-color-border);margin:8px 0}
+.vr-admin-badge-role{display:inline-flex;align-items:center;gap:6px;border:1px solid #c7d2fe;background:#eef2ff;color:#4338ca;border-radius:999px;padding:6px 10px;font-size:12px;font-weight:800}
+@media (max-width:1199.98px){.vr-admin-metrics,.vr-admin-filter{grid-template-columns:repeat(2,minmax(0,1fr))}.vr-admin-grid,.vr-admin-grid--wide{grid-template-columns:1fr}}
+@media (max-width:767.98px){.vr-admin-page-head{grid-template-columns:1fr}.vr-admin-page-head__actions{justify-content:flex-start}.vr-admin-metrics,.vr-admin-filter,.vr-admin-form-inline{grid-template-columns:1fr}.vr-admin-log-row{grid-template-columns:1fr}}

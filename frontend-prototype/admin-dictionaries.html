@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="assets/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="assets/css/tokens.css" rel="stylesheet"/>
+<link href="assets/css/base.css" rel="stylesheet"/>
+<link href="assets/css/layout.css" rel="stylesheet"/>
+<link href="assets/css/components.css" rel="stylesheet"/>
+<link href="assets/css/pages.css" rel="stylesheet"/>
+<link href="assets/css/social.css" rel="stylesheet"/><link href="assets/css/responsive.css" rel="stylesheet"/>
+<link href="assets/css/p1.css" rel="stylesheet"/>
+<link href="assets/css/admin.css" rel="stylesheet"/>
+<title>VoiceRoom — админка: Справочники</title>
+</head>
+<body>
+<a class="vr-skip" href="#main">К основному содержимому</a>
+<header class="vr-lk-topbar">
+<div class="vr-container--wide vr-lk-topbar__inner">
+<a aria-label="VoiceRoom — кабинет администратора" class="vr-logo" href="admin-dashboard.html"><img alt="" class="vr-logo__mark" src="assets/icons/vr-logo.svg"/><span class="vr-logo__text"><span class="vr-logo__name">VoiceRoom</span><span class="vr-logo__tagline">админ-кабинет</span></span></a>
+<nav aria-label="Быстрые переходы администратора" class="vr-lk-topbar__nav"><a class="vr-lk-topbar__public" href="index.html">Публичный сайт</a><a href="lk-dashboard.html">Личный кабинет</a><a href="admin-profiles.html">Профили</a><a href="admin-dictionaries.html">Справочники</a><a href="admin-eventlog.html">EventLog</a><a href="lk-tasks.html">Задачи</a><a href="lk-responses.html">Отклики</a></nav>
+<div class="vr-lk-topbar__actions"><span class="vr-status vr-status--blocked">ADMIN</span><span class="vr-user-chip"><span class="vr-user-chip__avatar">АД</span><span>Администратор</span></span><a class="vr-button vr-button--ghost" href="login.html">Выйти</a></div>
+</div>
+</header>
+<div class="vr-lk-layout vr-container--wide">
+<aside aria-label="Навигация администрирования" class="vr-lk-sidebar">
+<div class="vr-lk-sidebar__title">Администрирование</div>
+<a class="vr-lk-sidebar__public" href="index.html"><span>Публичная часть сайта</span></a>
+<a class="vr-lk-sidebar__public" href="lk-dashboard.html"><span>Личный кабинет пользователя</span></a>
+<div class="vr-admin-separator"></div>
+<a class="" data-admin-nav="admin-dashboard.html" href="admin-dashboard.html"><span>Обзор</span></a><a class="" data-admin-nav="admin-users.html" href="admin-users.html"><span>Пользователи</span></a><a class="" data-admin-nav="admin-profiles.html" href="admin-profiles.html"><span>Профили</span></a><a class="" data-admin-nav="admin-organizations.html" href="admin-organizations.html"><span>Организации</span></a><a class="" data-admin-nav="admin-projects.html" href="admin-projects.html"><span>Проекты</span></a><a class="is-active" data-admin-nav="admin-dictionaries.html" href="admin-dictionaries.html"><span>Справочники</span></a><a class="" data-admin-nav="admin-legal.html" href="admin-legal.html"><span>Юридические документы</span></a><a class="" data-admin-nav="admin-consents.html" href="admin-consents.html"><span>Согласия</span></a><a class="" data-admin-nav="admin-eventlog.html" href="admin-eventlog.html"><span>EventLog</span></a>
+<a data-lk-nav="lk-tasks.html" href="lk-tasks.html"><span>Задачи</span></a><a data-lk-nav="lk-responses.html" href="lk-responses.html"><span>Отклики</span></a></aside>
+<main class="vr-lk-main" id="main">
+<nav aria-label="Разделы администрирования" class="vr-admin-subnav"><a class="" href="admin-dashboard.html">Обзор</a><a class="" href="admin-users.html">Пользователи</a><a class="" href="admin-profiles.html">Профили</a><a class="" href="admin-organizations.html">Организации</a><a class="" href="admin-projects.html">Проекты</a><a class="is-active" href="admin-dictionaries.html">Справочники</a><a class="" href="admin-legal.html">Юридические документы</a><a class="" href="admin-consents.html">Согласия</a><a class="" href="admin-eventlog.html">EventLog</a></nav>
+<section class="vr-admin-page-head">
+<div><span class="vr-kicker">Админка.dictionaries</span><h1 class="vr-section-title">Справочники Highload-блоков</h1><p class="vr-muted">Управление нормализованными значениями фильтров и статусов без произвольного текста.</p></div>
+<div class="vr-admin-page-head__actions"><a class="vr-button vr-button--secondary" href="lk-dashboard.html">В пользовательский ЛК</a><a class="vr-button vr-button--ghost" href="index.html">На публичный сайт</a></div>
+</section>
+<!-- component: voiceroom:admin.dictionary.list -->
+<section class="vr-admin-grid"><div class="vr-admin-stack"><article class="vr-card"><h2 class="h4">Справочники MVP</h2><p class="vr-muted">Значения деактивируются и сохраняют историю. `UF_XML_ID` стабилен.</p><div class="vr-admin-table-wrap"><table class="vr-admin-table"><thead><tr><th>Справочник</th><th>Активных</th><th>Системный код</th><th>Действия</th></tr></thead><tbody><tr><td><strong>Профессиональные роли</strong></td><td>5</td><td><code>HL_ProfessionalRoles</code></td><td><button class="vr-button vr-button--secondary" data-toast="Открыты значения" type="button">Значения</button></td></tr><tr><td><strong>Жанры</strong></td><td>12</td><td><code>HL_Genres</code></td><td><button class="vr-button vr-button--secondary" data-toast="Открыты значения" type="button">Значения</button></td></tr><tr><td><strong>Статусы кандидатов</strong></td><td>9</td><td><code>HL_CandidateStatuses</code></td><td><button class="vr-button vr-button--secondary" data-toast="Открыты значения" type="button">Значения</button></td></tr></tbody></table></div></article></div><aside class="vr-card"><h2 class="h4">Добавить значение</h2><form><div class="vr-form-group"><label class="vr-label" for="dictCode">UF_XML_ID</label><input class="vr-input" id="dictCode" name="uf_xml_id" placeholder="new_value" required=""/></div><div class="vr-form-group"><label class="vr-label" for="dictName">UF_NAME</label><input class="vr-input" id="dictName" name="uf_name" placeholder="Новое значение" required=""/></div><div class="vr-form-group"><label class="vr-label" for="dictSort">UF_SORT</label><input class="vr-input" id="dictSort" name="uf_sort" type="number" value="500"/></div><button class="vr-button vr-button--primary" data-toast="Значение добавлено в прототипе" type="button">Добавить</button></form></aside></section>
+<!-- /component: voiceroom:admin.dictionary.list -->
+</main>
+</div>
+<footer class="vr-lk-footer"><div class="vr-container--wide">VoiceRoom · админ-кабинет · демонстрационный административный слой</div></footer>
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/forms.js"></script>
+<script src="assets/js/filters.js"></script>
+<script src="assets/js/p1.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+
+/* VoiceRoom v5 social network layer */
+.vr-activity-card { min-height: 100%; }
+.vr-task-card { min-height: 100%; display: flex; flex-direction: column; gap: 12px; }
+.vr-match { display: inline-flex; align-items: baseline; gap: 8px; padding: 10px 12px; border-radius: var(--vr-radius-md); background: rgba(79,70,229,.08); color: var(--vr-color-text); }
+.vr-match strong { font-size: 28px; line-height: 1; color: var(--vr-color-primary); }
+.vr-match--large { display: flex; justify-content: center; align-items: center; flex-direction: column; text-align: center; padding: 24px; margin-bottom: 18px; }
+.vr-match--large strong { font-size: 48px; }
+.vr-definition-list { display: grid; grid-template-columns: 140px 1fr; gap: 8px 16px; margin: 20px 0 0; }
+.vr-definition-list dt { color: var(--vr-color-muted); font-weight: 600; }
+.vr-definition-list dd { margin: 0; }
+.vr-thread { display: grid; gap: 12px; margin-bottom: 18px; }
+.vr-thread__item { border: 1px solid var(--vr-color-border); border-radius: var(--vr-radius-md); padding: 14px; background: var(--vr-color-surface); }
+.vr-thread__item p { margin: 6px 0 0; color: var(--vr-color-muted); }
+.vr-technical-page .vr-state-stage { margin-top: 16px; }
+@media (max-width: 767.98px) { .vr-definition-list { grid-template-columns: 1fr; } }
+
+
+/* VoiceRoom v6 Pulse layer */
+.vr-pulse-hero { background: linear-gradient(135deg, rgba(9,13,18,.04), rgba(6,182,212,.08)); }
+.vr-pulse-filterbar { display: flex; flex-wrap: wrap; gap: 10px; padding: 16px; border: 1px solid var(--vr-color-border); border-radius: var(--vr-radius-card); background: var(--vr-color-surface); }
+.vr-pulse-role-card { min-height: 100%; display: flex; flex-direction: column; gap: 12px; }
+.vr-pulse-role-card .vr-action-row { margin-top: auto; }
+.vr-demo-card { min-height: 100%; }

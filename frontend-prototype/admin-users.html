@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="assets/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="assets/css/tokens.css" rel="stylesheet"/>
+<link href="assets/css/base.css" rel="stylesheet"/>
+<link href="assets/css/layout.css" rel="stylesheet"/>
+<link href="assets/css/components.css" rel="stylesheet"/>
+<link href="assets/css/pages.css" rel="stylesheet"/>
+<link href="assets/css/social.css" rel="stylesheet"/><link href="assets/css/responsive.css" rel="stylesheet"/>
+<link href="assets/css/p1.css" rel="stylesheet"/>
+<link href="assets/css/admin.css" rel="stylesheet"/>
+<title>VoiceRoom — админка: Пользователи</title>
+</head>
+<body>
+<a class="vr-skip" href="#main">К основному содержимому</a>
+<header class="vr-lk-topbar">
+<div class="vr-container--wide vr-lk-topbar__inner">
+<a aria-label="VoiceRoom — кабинет администратора" class="vr-logo" href="admin-dashboard.html"><img alt="" class="vr-logo__mark" src="assets/icons/vr-logo.svg"/><span class="vr-logo__text"><span class="vr-logo__name">VoiceRoom</span><span class="vr-logo__tagline">админ-кабинет</span></span></a>
+<nav aria-label="Быстрые переходы администратора" class="vr-lk-topbar__nav"><a class="vr-lk-topbar__public" href="index.html">Публичный сайт</a><a href="lk-dashboard.html">Личный кабинет</a><a href="admin-profiles.html">Профили</a><a href="admin-dictionaries.html">Справочники</a><a href="admin-eventlog.html">EventLog</a><a href="lk-tasks.html">Задачи</a><a href="lk-responses.html">Отклики</a></nav>
+<div class="vr-lk-topbar__actions"><span class="vr-status vr-status--blocked">ADMIN</span><span class="vr-user-chip"><span class="vr-user-chip__avatar">АД</span><span>Администратор</span></span><a class="vr-button vr-button--ghost" href="login.html">Выйти</a></div>
+</div>
+</header>
+<div class="vr-lk-layout vr-container--wide">
+<aside aria-label="Навигация администрирования" class="vr-lk-sidebar">
+<div class="vr-lk-sidebar__title">Администрирование</div>
+<a class="vr-lk-sidebar__public" href="index.html"><span>Публичная часть сайта</span></a>
+<a class="vr-lk-sidebar__public" href="lk-dashboard.html"><span>Личный кабинет пользователя</span></a>
+<div class="vr-admin-separator"></div>
+<a class="" data-admin-nav="admin-dashboard.html" href="admin-dashboard.html"><span>Обзор</span></a><a class="is-active" data-admin-nav="admin-users.html" href="admin-users.html"><span>Пользователи</span></a><a class="" data-admin-nav="admin-profiles.html" href="admin-profiles.html"><span>Профили</span></a><a class="" data-admin-nav="admin-organizations.html" href="admin-organizations.html"><span>Организации</span></a><a class="" data-admin-nav="admin-projects.html" href="admin-projects.html"><span>Проекты</span></a><a class="" data-admin-nav="admin-dictionaries.html" href="admin-dictionaries.html"><span>Справочники</span></a><a class="" data-admin-nav="admin-legal.html" href="admin-legal.html"><span>Юридические документы</span></a><a class="" data-admin-nav="admin-consents.html" href="admin-consents.html"><span>Согласия</span></a><a class="" data-admin-nav="admin-eventlog.html" href="admin-eventlog.html"><span>EventLog</span></a>
+<a data-lk-nav="lk-tasks.html" href="lk-tasks.html"><span>Задачи</span></a><a data-lk-nav="lk-responses.html" href="lk-responses.html"><span>Отклики</span></a></aside>
+<main class="vr-lk-main" id="main">
+<nav aria-label="Разделы администрирования" class="vr-admin-subnav"><a class="" href="admin-dashboard.html">Обзор</a><a class="is-active" href="admin-users.html">Пользователи</a><a class="" href="admin-profiles.html">Профили</a><a class="" href="admin-organizations.html">Организации</a><a class="" href="admin-projects.html">Проекты</a><a class="" href="admin-dictionaries.html">Справочники</a><a class="" href="admin-legal.html">Юридические документы</a><a class="" href="admin-consents.html">Согласия</a><a class="" href="admin-eventlog.html">EventLog</a></nav>
+<section class="vr-admin-page-head">
+<div><span class="vr-kicker">Админка.users</span><h1 class="vr-section-title">Пользователи и доступы</h1><p class="vr-muted">Просмотр пользователей, групп и блокировок без смешения с бизнес-ролями VoiceRoom.</p></div>
+<div class="vr-admin-page-head__actions"><a class="vr-button vr-button--secondary" href="lk-dashboard.html">В пользовательский ЛК</a><a class="vr-button vr-button--ghost" href="index.html">На публичный сайт</a></div>
+</section>
+<!-- component: voiceroom:admin.user.list -->
+<form class="vr-card vr-admin-filter" data-work-filter="">
+<div><label class="vr-label" for="adminUserQ">Поиск</label><input class="vr-input" id="adminUserQ" name="q" placeholder="Email, имя, организация" type="search"/></div>
+<div><label class="vr-label" for="adminUserGroup">Группа</label><select class="vr-select" id="adminUserGroup" name="group"><option value="">Все</option><option>REGISTERED_USER</option><option>VR_MODERATOR</option><option>ADMIN</option></select></div>
+<div><label class="vr-label" for="adminUserStatus">Статус</label><select class="vr-select" id="adminUserStatus" name="status"><option value="">Любой</option><option>Активен</option><option>Заблокирован</option><option>Email ожидает подтверждения</option></select></div>
+<div><button class="vr-button vr-button--secondary w-100" data-work-reset="" type="button">Сбросить</button></div>
+</form>
+<section class="vr-admin-table-wrap" data-work-results=""><table class="vr-admin-table"><thead><tr><th>Пользователь</th><th>Группы</th><th>Статус</th><th>Последнее действие</th><th>Действия</th></tr></thead><tbody><tr data-search="Анна Смирнова anna registered_user активен" data-work-card=""><td><strong>Анна Смирнова</strong><div class="vr-muted">anna@example.test</div></td><td>REGISTERED_USER</td><td><span class="vr-status vr-status--success">Активен</span></td><td>Изменила видимость</td><td class="vr-admin-row-actions"><button class="vr-button vr-button--secondary" data-toast="Открыта карточка пользователя" type="button">Открыть</button><button class="vr-button vr-button--danger" data-modal-open="#blockUserModal" type="button">Блокировать</button></td></tr><tr data-search="Игорь Тихонов igor registered_user vr_moderator активен" data-work-card=""><td><strong>Игорь Тихонов</strong><div class="vr-muted">igor@example.test</div></td><td>REGISTERED_USER, VR_MODERATOR</td><td><span class="vr-status vr-status--success">Активен</span></td><td>Создал проект</td><td class="vr-admin-row-actions"><button class="vr-button vr-button--secondary" data-toast="Открыта карточка пользователя" type="button">Открыть</button></td></tr><tr data-search="demo blocked заблокирован" data-work-card=""><td><strong>Demo Blocked</strong><div class="vr-muted">blocked@example.test</div></td><td>REGISTERED_USER</td><td><span class="vr-status vr-status--blocked">Заблокирован</span></td><td>Попытка входа</td><td class="vr-admin-row-actions"><button class="vr-button vr-button--secondary" data-toast="Открыта карточка пользователя" type="button">Открыть</button></td></tr></tbody></table></section>
+<!-- /component: voiceroom:admin.user.list -->
+<div class="vr-modal-backdrop" id="blockUserModal"><div aria-labelledby="blockUserTitle" aria-modal="true" class="vr-modal" role="dialog"><h2 class="h4" id="blockUserTitle">Блокировать пользователя?</h2><p class="vr-muted">Действие ограничит вход и будет записано в EventLog.</p><div class="vr-form-group"><label class="vr-label" for="blockReason">Причина блокировки</label><textarea aria-describedby="blockReasonHelp" class="vr-textarea" id="blockReason" name="block_reason" required=""></textarea><div class="vr-help" id="blockReasonHelp">Причина видна только администраторам.</div></div><div class="vr-modal__actions"><button class="vr-button vr-button--ghost" data-modal-close="" type="button">Отмена</button><button class="vr-button vr-button--danger" data-modal-close="" data-toast="Пользователь заблокирован в прототипе" type="button">Блокировать</button></div></div></div>
+</main>
+</div>
+<footer class="vr-lk-footer"><div class="vr-container--wide">VoiceRoom · админ-кабинет · демонстрационный административный слой</div></footer>
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/forms.js"></script>
+<script src="assets/js/filters.js"></script>
+<script src="assets/js/p1.js"></script>
+</body>
+</html>

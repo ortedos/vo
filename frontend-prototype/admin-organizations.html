@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="assets/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="assets/css/tokens.css" rel="stylesheet"/>
+<link href="assets/css/base.css" rel="stylesheet"/>
+<link href="assets/css/layout.css" rel="stylesheet"/>
+<link href="assets/css/components.css" rel="stylesheet"/>
+<link href="assets/css/pages.css" rel="stylesheet"/>
+<link href="assets/css/social.css" rel="stylesheet"/><link href="assets/css/responsive.css" rel="stylesheet"/>
+<link href="assets/css/p1.css" rel="stylesheet"/>
+<link href="assets/css/admin.css" rel="stylesheet"/>
+<title>VoiceRoom — админка: Организации</title>
+</head>
+<body>
+<a class="vr-skip" href="#main">К основному содержимому</a>
+<header class="vr-lk-topbar">
+<div class="vr-container--wide vr-lk-topbar__inner">
+<a aria-label="VoiceRoom — кабинет администратора" class="vr-logo" href="admin-dashboard.html"><img alt="" class="vr-logo__mark" src="assets/icons/vr-logo.svg"/><span class="vr-logo__text"><span class="vr-logo__name">VoiceRoom</span><span class="vr-logo__tagline">админ-кабинет</span></span></a>
+<nav aria-label="Быстрые переходы администратора" class="vr-lk-topbar__nav"><a class="vr-lk-topbar__public" href="index.html">Публичный сайт</a><a href="lk-dashboard.html">Личный кабинет</a><a href="admin-profiles.html">Профили</a><a href="admin-dictionaries.html">Справочники</a><a href="admin-eventlog.html">EventLog</a><a href="lk-tasks.html">Задачи</a><a href="lk-responses.html">Отклики</a></nav>
+<div class="vr-lk-topbar__actions"><span class="vr-status vr-status--blocked">ADMIN</span><span class="vr-user-chip"><span class="vr-user-chip__avatar">АД</span><span>Администратор</span></span><a class="vr-button vr-button--ghost" href="login.html">Выйти</a></div>
+</div>
+</header>
+<div class="vr-lk-layout vr-container--wide">
+<aside aria-label="Навигация администрирования" class="vr-lk-sidebar">
+<div class="vr-lk-sidebar__title">Администрирование</div>
+<a class="vr-lk-sidebar__public" href="index.html"><span>Публичная часть сайта</span></a>
+<a class="vr-lk-sidebar__public" href="lk-dashboard.html"><span>Личный кабинет пользователя</span></a>
+<div class="vr-admin-separator"></div>
+<a class="" data-admin-nav="admin-dashboard.html" href="admin-dashboard.html"><span>Обзор</span></a><a class="" data-admin-nav="admin-users.html" href="admin-users.html"><span>Пользователи</span></a><a class="" data-admin-nav="admin-profiles.html" href="admin-profiles.html"><span>Профили</span></a><a class="is-active" data-admin-nav="admin-organizations.html" href="admin-organizations.html"><span>Организации</span></a><a class="" data-admin-nav="admin-projects.html" href="admin-projects.html"><span>Проекты</span></a><a class="" data-admin-nav="admin-dictionaries.html" href="admin-dictionaries.html"><span>Справочники</span></a><a class="" data-admin-nav="admin-legal.html" href="admin-legal.html"><span>Юридические документы</span></a><a class="" data-admin-nav="admin-consents.html" href="admin-consents.html"><span>Согласия</span></a><a class="" data-admin-nav="admin-eventlog.html" href="admin-eventlog.html"><span>EventLog</span></a>
+<a data-lk-nav="lk-tasks.html" href="lk-tasks.html"><span>Задачи</span></a><a data-lk-nav="lk-responses.html" href="lk-responses.html"><span>Отклики</span></a></aside>
+<main class="vr-lk-main" id="main">
+<nav aria-label="Разделы администрирования" class="vr-admin-subnav"><a class="" href="admin-dashboard.html">Обзор</a><a class="" href="admin-users.html">Пользователи</a><a class="" href="admin-profiles.html">Профили</a><a class="is-active" href="admin-organizations.html">Организации</a><a class="" href="admin-projects.html">Проекты</a><a class="" href="admin-dictionaries.html">Справочники</a><a class="" href="admin-legal.html">Юридические документы</a><a class="" href="admin-consents.html">Согласия</a><a class="" href="admin-eventlog.html">EventLog</a></nav>
+<section class="vr-admin-page-head">
+<div><span class="vr-kicker">Админка.organizations</span><h1 class="vr-section-title">Организации и участники</h1><p class="vr-muted">Контроль карточек организаций, участников и ролей owner / manager / member / viewer.</p></div>
+<div class="vr-admin-page-head__actions"><a class="vr-button vr-button--secondary" href="lk-dashboard.html">В пользовательский ЛК</a><a class="vr-button vr-button--ghost" href="index.html">На публичный сайт</a></div>
+</section>
+<!-- component: voiceroom:admin.organization.list -->
+<section class="vr-admin-grid--wide"><article class="vr-card"><h2 class="h4">Организации</h2><p class="vr-muted">Карточки студий и команд, участники, статус и связь с проектами.</p><div class="vr-admin-table-wrap"><table class="vr-admin-table"><thead><tr><th>Организация</th><th>Тип</th><th>Участники</th><th>Статус</th><th>Действия</th></tr></thead><tbody><tr><td><strong>Северный звук</strong><div class="vr-muted">Москва · dubbing_studio</div></td><td>Студия дубляжа</td><td>4</td><td><span class="vr-status vr-status--success">Активна</span></td><td><button class="vr-button vr-button--secondary" data-toast="Карточка организации открыта" type="button">Открыть</button></td></tr><tr><td><strong>Game Voice Lab</strong><div class="vr-muted">Удаленно · game_studio</div></td><td>Игровая студия</td><td>2</td><td><span class="vr-status vr-status--warning">На проверке</span></td><td><button class="vr-button vr-button--secondary" data-toast="Карточка организации открыта" type="button">Открыть</button></td></tr></tbody></table></div></article><article class="vr-card"><h2 class="h4">Права организации</h2><p class="vr-muted">Owner и manager могут создавать проекты от организации. Viewer работает в режиме просмотра.</p><div class="vr-admin-permission-card"><strong>Контроль:</strong> исключение участника и смена ролей доступны только owner.</div></article></section>
+<!-- /component: voiceroom:admin.organization.list -->
+</main>
+</div>
+<footer class="vr-lk-footer"><div class="vr-container--wide">VoiceRoom · админ-кабинет · демонстрационный административный слой</div></footer>
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/forms.js"></script>
+<script src="assets/js/filters.js"></script>
+<script src="assets/js/p1.js"></script>
+</body>
+</html>

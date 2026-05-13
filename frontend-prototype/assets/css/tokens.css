@@ -1,0 +1,31 @@
+/* VoiceRoom design tokens */
+:root{
+  --vr-color-hero-bg:#090D12;
+  --vr-color-primary:#4F46E5;
+  --vr-color-primary-hover:#4338CA;
+  --vr-color-accent:#06B6D4;
+  --vr-color-bg:#F8FAFC;
+  --vr-color-surface:#FFFFFF;
+  --vr-color-surface-muted:#F1F5F9;
+  --vr-color-text:#0F172A;
+  --vr-color-muted:#475569;
+  --vr-color-soft:#94A3B8;
+  --vr-color-border:#E2E8F0;
+  --vr-color-success:#16A34A;
+  --vr-color-warning:#F59E0B;
+  --vr-color-error:#DC2626;
+  --vr-color-info:#2563EB;
+  --vr-color-draft:#94A3B8;
+  --vr-color-blocked:#991B1B;
+  --vr-shadow-card:0 18px 48px rgba(15,23,42,.08);
+  --vr-shadow-soft:0 8px 24px rgba(15,23,42,.06);
+  --vr-radius-sm:8px;
+  --vr-radius-md:12px;
+  --vr-radius-card:18px;
+  --vr-space-xs:4px;
+  --vr-space-sm:8px;
+  --vr-space-md:16px;
+  --vr-space-lg:24px;
+  --vr-space-xl:32px;
+  --vr-space-xxl:48px;
+}

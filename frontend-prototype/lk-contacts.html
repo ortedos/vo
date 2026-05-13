@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+
+<html lang="ru"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><link href="assets/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="assets/css/tokens.css" rel="stylesheet"/>
+<link href="assets/css/base.css" rel="stylesheet"/>
+<link href="assets/css/layout.css" rel="stylesheet"/>
+<link href="assets/css/components.css" rel="stylesheet"/>
+<link href="assets/css/pages.css" rel="stylesheet"/>
+<link href="assets/css/social.css" rel="stylesheet"/><link href="assets/css/responsive.css" rel="stylesheet"/><title>VoiceRoom — контакты</title></head>
+<body><a class="vr-skip" href="#main">К основному содержимому</a><header class="vr-lk-topbar">
+<div class="vr-container--wide vr-lk-topbar__inner">
+<a aria-label="VoiceRoom — дашборд" class="vr-logo" href="lk-dashboard.html"><img alt="" class="vr-logo__mark" src="assets/icons/vr-logo.svg"/><span class="vr-logo__text"><span class="vr-logo__name">VoiceRoom</span><span class="vr-logo__tagline">личный кабинет</span></span></a>
+<nav aria-label="Быстрые переходы личного кабинета" class="vr-lk-topbar__nav"><a class="vr-lk-topbar__public" href="index.html">Публичный сайт</a>
+<a href="lk-dashboard.html">Дашборд</a>
+<a href="lk-search.html">Поиск</a>
+<a href="lk-projects.html">Проекты</a><a href="lk-tasks.html">Задачи</a><a href="lk-responses.html">Отклики</a>
+<a href="profile-public.html">Публичная карточка</a>
+</nav>
+<div class="vr-lk-topbar__actions">
+<span class="vr-status vr-status--draft">Профиль 68%</span>
+<div class="vr-notifications" data-notifications="">
+<button aria-controls="lkNotificationsPopover" aria-expanded="false" aria-haspopup="dialog" class="vr-lk-notify" data-notifications-toggle="" type="button"><span aria-hidden="true">3</span><span class="visually-hidden">Открыть уведомления</span></button>
+<div aria-labelledby="lkNotificationsTitle" aria-modal="false" class="vr-notifications__popover" id="lkNotificationsPopover" role="dialog">
+<div class="vr-notifications__head"><strong id="lkNotificationsTitle">Уведомления</strong><a href="lk-notifications.html">Все</a></div>
+<a class="vr-notification-item" href="lk-invitations.html"><span class="vr-status vr-status--warning">Проба</span><strong>Новая проба по проекту «Анимационный тизер»</strong><small>Дедлайн: 12 мая</small></a>
+<a class="vr-notification-item" href="lk-profile-visibility.html"><span class="vr-status vr-status--info">Видимость</span><strong>Проверьте публичные поля перед публикацией</strong><small>Контакты открываются по разрешению</small></a>
+<a class="vr-notification-item" href="lk-profile-demo.html"><span class="vr-status vr-status--draft">Демо</span><strong>Одно демо сохранено как черновик</strong><small>Требуется согласие для публикации</small></a>
+</div>
+</div>
+<span class="vr-user-chip"><span class="vr-user-chip__avatar">АС</span><span>Анна Смирнова</span></span>
+<a class="vr-button vr-button--ghost" href="login.html">Выйти</a>
+</div>
+</div>
+</header><div class="vr-lk-layout vr-container--wide"><aside aria-label="Навигация личного кабинета" class="vr-lk-sidebar">
+<div class="vr-lk-sidebar__title">Личный кабинет</div><a class="vr-lk-sidebar__public" href="index.html"><span>Публичная часть сайта</span></a>
+<a data-lk-nav="lk-dashboard.html" href="lk-dashboard.html"><span>Дашборд</span></a>
+<a data-lk-nav="lk-profile-edit.html" href="lk-profile-edit.html"><span>Профиль</span></a>
+<a data-lk-nav="lk-profile-demo.html" href="lk-profile-demo.html"><span>Демо / портфолио</span></a>
+<a data-lk-nav="lk-profile-visibility.html" href="lk-profile-visibility.html"><span>Видимость</span></a>
+<a class="is-active" data-lk-nav="lk-contacts.html" href="lk-contacts.html"><span>Контакты</span></a>
+<a data-lk-nav="lk-search.html" href="lk-search.html"><span>Поиск специалистов</span></a>
+<a data-lk-nav="lk-specialist.html" href="lk-specialist.html"><span>Карточка специалиста</span></a>
+<a data-lk-nav="lk-projects.html" href="lk-projects.html"><span>Проекты</span></a><a data-lk-nav="lk-tasks.html" href="lk-tasks.html"><span>Задачи</span></a><a data-lk-nav="lk-responses.html" href="lk-responses.html"><span>Отклики</span></a>
+<a data-lk-nav="lk-invitations.html" href="lk-invitations.html"><span>Приглашения</span></a>
+<a data-lk-nav="lk-notifications.html" href="lk-notifications.html"><span>Уведомления</span></a>
+<a data-lk-nav="lk-settings.html" href="lk-settings.html"><span>Настройки</span></a>
+</aside><main class="vr-lk-main" id="main"><section class="vr-card mb-4"><span class="vr-kicker">Контакты</span><h1 class="vr-section-title">Профессиональные контакты</h1><p class="vr-muted">Контакты могут быть публичными или скрытыми по решению пользователя. Это настройки аккаунта.</p><form data-prototype-form="" data-success="Контакты сохранены"><div class="vr-contact-grid"><div><label class="form-label" for="contact-email">Публичный email</label><input class="form-control" id="contact-email" name="public_email" type="email" value="voice@example.com"/></div><div><label class="form-label" for="contact-phone">Телефон</label><input class="form-control" id="contact-phone" name="phone" type="tel" value="+7 999 000-00-00"/></div><div><label class="form-label" for="contact-telegram">Telegram</label><input class="form-control" id="contact-telegram" name="telegram" value="@voice_actor"/></div><div><label class="form-label" for="contact-visibility">Видимость контактов</label><select class="form-select" id="contact-visibility" name="contacts_visibility"><option value="private">Скрыты</option><option value="registered">Только авторизованные</option><option value="public">Публично</option></select></div></div><div class="vr-alert vr-alert--warning is-hidden mt-3" data-contact-warning=""><strong>Контакты будут видны публично</strong><p class="vr-small mb-0">Перед открытием контактов проверьте согласие на публикацию персональных данных.</p></div><div class="vr-form-actions"><button class="vr-button vr-button--primary" type="submit">Сохранить контакты</button><a class="vr-button vr-button--secondary" href="lk-profile-visibility.html">Настроить видимость</a></div></form></section></main></div><footer class="vr-lk-footer"><div class="vr-container--wide">VoiceRoom · личный кабинет · демонстрационный прототип</div></footer>
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/forms.js"></script>
+<script src="assets/js/filters.js"></script></body></html>

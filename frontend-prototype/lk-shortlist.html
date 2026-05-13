@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="assets/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="assets/css/tokens.css" rel="stylesheet"/>
+<link href="assets/css/base.css" rel="stylesheet"/>
+<link href="assets/css/layout.css" rel="stylesheet"/>
+<link href="assets/css/components.css" rel="stylesheet"/>
+<link href="assets/css/pages.css" rel="stylesheet"/>
+<link href="assets/css/social.css" rel="stylesheet"/><link href="assets/css/responsive.css" rel="stylesheet"/>
+<link href="assets/css/p1.css" rel="stylesheet"/>
+<title>VoiceRoom — short-list</title>
+</head>
+<body>
+<a class="vr-skip" href="#main">К основному содержимому</a>
+<header class="vr-lk-topbar">
+<div class="vr-container--wide vr-lk-topbar__inner">
+<a aria-label="VoiceRoom — дашборд" class="vr-logo" href="lk-dashboard.html"><img alt="" class="vr-logo__mark" src="assets/icons/vr-logo.svg"/><span class="vr-logo__text"><span class="vr-logo__name">VoiceRoom</span><span class="vr-logo__tagline">личный кабинет</span></span></a>
+<nav aria-label="Быстрые переходы " class="vr-lk-topbar__nav"><a class="vr-lk-topbar__public" href="index.html">Публичный сайт</a>
+<a href="lk-search.html">Поиск</a>
+<a href="lk-projects.html">Проекты</a><a href="lk-tasks.html">Задачи</a><a href="lk-responses.html">Отклики</a>
+<a href="lk-shortlist.html">Short-list</a>
+<a href="lk-audition.html">Проба</a>
+</nav>
+<div class="vr-lk-topbar__actions">
+
+<div class="vr-notifications" data-notifications="">
+<button aria-controls="p1NotificationsPopover" aria-expanded="false" aria-haspopup="dialog" class="vr-lk-notify" data-notifications-toggle="" type="button"><span aria-hidden="true">4</span><span class="visually-hidden">Открыть уведомления</span></button>
+<div aria-labelledby="p1NotificationsTitle" aria-modal="false" class="vr-notifications__popover" id="p1NotificationsPopover" role="dialog">
+<div class="vr-notifications__head"><strong id="p1NotificationsTitle">Уведомления</strong><a href="lk-notifications.html">Все</a></div>
+<a class="vr-notification-item" href="lk-audition.html"><span class="vr-status vr-status--warning">Проба</span><strong>Кандидат отправил ссылку на пробу</strong><small>Проверить до 12 мая</small></a>
+<a class="vr-notification-item" href="lk-shortlist.html"><span class="vr-status vr-status--info">Short-list</span><strong>3 кандидата ожидают решения</strong><small>Проект «Анимационный тизер»</small></a>
+</div>
+</div>
+<span class="vr-user-chip"><span class="vr-user-chip__avatar">ИТ</span><span>Игорь Тихонов</span></span>
+<a class="vr-button vr-button--ghost" href="login.html">Выйти</a>
+</div>
+</div>
+</header>
+<div class="vr-lk-layout vr-container--wide">
+<aside aria-label="Навигация личного кабинета" class="vr-lk-sidebar">
+<div class="vr-lk-sidebar__title">Рабочий сценарий</div><a class="vr-lk-sidebar__public" href="index.html"><span>Публичная часть сайта</span></a>
+<a class="" data-lk-nav="lk-dashboard.html" href="lk-dashboard.html"><span>Дашборд</span></a>
+<a class="" data-lk-nav="lk-profile-edit.html" href="lk-profile-edit.html"><span>Профиль</span></a>
+<a class="" data-lk-nav="lk-profile-demo.html" href="lk-profile-demo.html"><span>Демо / портфолио</span></a>
+<a class="" data-lk-nav="lk-profile-visibility.html" href="lk-profile-visibility.html"><span>Видимость</span></a>
+<a class="" data-lk-nav="lk-search.html" href="lk-search.html"><span>Поиск специалистов</span></a>
+<a class="" data-lk-nav="lk-specialist.html" href="lk-specialist.html"><span>Карточка специалиста</span></a>
+<a class="" data-lk-nav="lk-projects.html" href="lk-projects.html"><span>Проекты</span></a><a data-lk-nav="lk-tasks.html" href="lk-tasks.html"><span>Задачи</span></a><a data-lk-nav="lk-responses.html" href="lk-responses.html"><span>Отклики</span></a>
+<a class="" data-lk-nav="lk-project.html" href="lk-project.html"><span>Карточка проекта</span></a>
+<a class="" data-lk-nav="lk-project-role.html" href="lk-project-role.html"><span>Роль в проекте</span></a>
+<a class="is-active" data-lk-nav="lk-shortlist.html" href="lk-shortlist.html"><span>Short-list</span></a>
+<a class="" data-lk-nav="lk-audition.html" href="lk-audition.html"><span>Проба</span></a>
+<a class="" data-lk-nav="lk-invitations.html" href="lk-invitations.html"><span>Приглашения</span></a>
+</aside>
+<!-- component: voiceroom:shortlist.table --><main class="vr-lk-main" id="main">
+
+<section class="vr-p1-page-head">
+<div><span class="vr-kicker">Short-list</span><h1 class="vr-section-title">Short-list кандидатов</h1><p class="vr-muted">Таблица кандидатов с комментариями, статусами и действиями запроса пробы / утверждения / отклонения.</p></div>
+<div class="vr-p1-page-head__actions"><a class="vr-button vr-button--secondary" href="lk-search.html">Добавить кандидата</a><button class="vr-button vr-button--primary" data-modal-open="#requestAuditionModal" type="button">Запросить пробу</button></div>
+</section>
+<section class="vr-card mb-4" data-p1-filter=""><div class="vr-p1-filter-grid"><div><label class="form-label" for="shortlistQ">Поиск</label><input autocomplete="off" class="form-control" data-p1-filter-field="" id="shortlistQ" name="q" placeholder="Кандидат, роль или комментарий" type="search"/></div><div><label class="form-label" for="shortlistStatus">Статус</label><select class="form-select" data-p1-filter-field="" id="shortlistStatus" name="status"><option value="">Все</option><option>В short-list</option><option>Найден</option><option>Проба запрошена</option><option>Утвержден</option><option>Отклонен</option></select></div><div><label class="form-label" for="shortlistRole">Роль в проекте</label><select class="form-select" data-p1-filter-field="" id="shortlistRole" name="role"><option value="">Все роли</option><option>Главный персонаж</option><option>Второй персонаж</option><option>Адаптация текста</option></select></div><div><button class="vr-button vr-button--secondary w-100" data-p1-reset="" type="button">Сбросить · активных <span data-p1-active-count="">0</span></button></div></div></section>
+<div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3"><h2 class="h4 mb-0">Кандидатов: <span data-p1-result-count="">3</span></h2><span class="vr-muted">Short-list видят только участники проекта с правами</span></div>
+<!-- component: voiceroom:shortlist.table -->
+<section class="vr-card mb-4">
+<h2 class="h4">Сравнение перед решением</h2>
+<p class="vr-muted">Short-list — это рабочий экран выбора: кого пригласить, кому запросить пробу, кого отклонить.</p>
+<!-- component: voiceroom:candidate.compare -->
+<div class="vr-decision-matrix">
+<div class="vr-decision-row"><div class="vr-decision-cell vr-decision-cell--head">Критерий</div><div class="vr-decision-cell vr-decision-cell--head">Анна Смирнова</div><div class="vr-decision-cell vr-decision-cell--head">Дмитрий Лебедев</div><div class="vr-decision-cell vr-decision-cell--head">Мария Волкова</div></div>
+<div class="vr-decision-row"><div class="vr-decision-cell">Совпадение с ролью</div><div class="vr-decision-cell vr-decision-good">92% · основной кандидат</div><div class="vr-decision-cell vr-decision-warn">68% · лучше на вторую роль</div><div class="vr-decision-cell">54% · полезна для укладки</div></div>
+<div class="vr-decision-row"><div class="vr-decision-cell">Демо</div><div class="vr-decision-cell vr-decision-good">Открытое персонажное демо</div><div class="vr-decision-cell vr-decision-warn">Часть демо закрыта</div><div class="vr-decision-cell">Портфолио по адаптации</div></div>
+<div class="vr-decision-row"><div class="vr-decision-cell">Риск</div><div class="vr-decision-cell">Подтвердить срок записи</div><div class="vr-decision-cell">Другой возраст звучания</div><div class="vr-decision-cell">Текстовый кандидат</div></div>
+<div class="vr-decision-row"><div class="vr-decision-cell">Следующее действие</div><div class="vr-decision-cell"><a class="vr-button vr-button--primary" href="lk-audition.html">Запросить пробу</a></div><div class="vr-decision-cell"><button class="vr-button vr-button--secondary" data-toast="Кандидат оставлен как резерв" type="button">Оставить резервом</button></div><div class="vr-decision-cell"><button class="vr-button vr-button--secondary" data-toast="Комментарий добавлен к роли адаптации" type="button">К роли укладки</button></div></div>
+</div>
+<!-- /component: voiceroom:candidate.compare -->
+</section>
+<section class="vr-p1-table-wrap"><table class="vr-p1-table"><thead><tr><th>Кандидат</th><th>Роль</th><th>Статус</th><th>Комментарий</th><th>Действия</th></tr></thead><tbody><tr data-p1-card="" data-search="анна смирнова актер озвучивания главный персонаж в short-list хорошее совпадение по тембру"><td><strong>Анна Смирнова</strong><div class="vr-muted">Актер озвучивания</div></td><td>Главный персонаж</td><td><select aria-label="Статус Анны Смирновой" class="form-select form-select-sm" data-p1-status-select="" id="candidateStatusAnna" name="candidate_status_anna"><option>В short-list</option><option>Проба запрошена</option><option>Утвержден</option><option>Отклонен</option></select></td><td>Хорошее совпадение по тембру.</td><td><div class="vr-p1-row-actions"><button class="vr-button vr-button--secondary" data-modal-open="#requestAuditionModal" type="button">Проба</button><button class="vr-button vr-button--ghost" data-modal-open="#candidateCommentModal" type="button">Комментарий</button><button class="vr-button vr-button--secondary" data-toast="Кандидат утвержден" type="button">Утвердить</button><button class="vr-button vr-button--danger" data-toast="Кандидат отклонен" type="button">Отклонить</button></div></td></tr><tr data-p1-card="" data-search="дмитрий лебедев актер озвучивания второй персонаж найден нужно проверить подачу"><td><strong>Дмитрий Лебедев</strong><div class="vr-muted">Актер озвучивания</div></td><td>Второй персонаж</td><td><span class="vr-status vr-status--info">Найден</span></td><td>Нужно проверить подачу.</td><td><div class="vr-p1-row-actions"><button class="vr-button vr-button--secondary" data-modal-open="#inviteShortlistCandidateModal" type="button">Пригласить</button></div></td></tr><tr data-p1-card="" data-search="мария волкова укладчик адаптация текста проба запрошена ожидаем ссылку"><td><strong>Мария Волкова</strong><div class="vr-muted">Укладчик</div></td><td>Адаптация текста</td><td><span class="vr-status vr-status--warning">Проба запрошена</span></td><td>Ожидаем ссылку до 12 мая.</td><td><a class="vr-button vr-button--secondary" href="lk-audition.html">Открыть пробу</a><button class="vr-button vr-button--secondary" data-toast="Кандидат утвержден" type="button">Утвердить</button><button class="vr-button vr-button--danger" data-toast="Кандидат отклонен" type="button">Отклонить</button></td></tr></tbody></table></section>
+<div class="vr-empty vr-p1-hidden mt-3" data-p1-empty=""><img alt="" src="assets/img/empty-state.svg"/><strong>Расширьте параметры кандидатов</strong><p class="vr-muted">Следующее действие: сбросить фильтры или добавить кандидата из закрытого поиска.</p><button class="vr-button vr-button--primary" data-p1-reset="" type="button">Сбросить фильтры</button></div>
+<!-- /component: voiceroom:shortlist.table -->
+<div class="vr-modal-backdrop" id="requestAuditionModal"><div aria-labelledby="requestAuditionTitle" aria-modal="true" class="vr-modal" role="dialog"><h2 class="h4" id="requestAuditionTitle">Запросить пробу</h2><label class="form-label" for="auditionInstructionShort">Инструкция</label><textarea class="form-control" id="auditionInstructionShort" name="instruction" required="" rows="3">Запишите короткую сцену и приложите ссылку VK Видео или внешний URL.</textarea><label class="form-label mt-3" for="auditionDeadlineShort">Дедлайн</label><input class="form-control" id="auditionDeadlineShort" name="deadline_at" required="" type="date"/><div class="vr-modal__actions mt-3"><button class="vr-button vr-button--primary" data-modal-close="" data-toast="Запрос пробы отправлен" type="button">Отправить</button><button class="vr-button vr-button--ghost" data-modal-close="" type="button">Отмена</button></div></div></div>
+<div class="vr-modal-backdrop" id="candidateCommentModal"><div aria-labelledby="candidateCommentTitle" aria-modal="true" class="vr-modal" role="dialog"><h2 class="h4" id="candidateCommentTitle">Комментарий к кандидату</h2><label class="form-label" for="candidateCommentText">Текст комментария</label><textarea class="form-control" id="candidateCommentText" name="comment" required="" rows="3"></textarea><div class="vr-modal__actions mt-3"><button class="vr-button vr-button--primary" data-modal-close="" data-toast="Комментарий добавлен" type="button">Добавить</button><button class="vr-button vr-button--ghost" data-modal-close="" type="button">Отмена</button></div></div></div>
+<div class="vr-modal-backdrop" id="inviteShortlistCandidateModal"><div aria-labelledby="inviteShortlistCandidateTitle" aria-modal="true" class="vr-modal vr-modal--wide" role="dialog"><h2 class="h4" id="inviteShortlistCandidateTitle">Пригласить кандидата</h2><p class="vr-muted">Даже из short-list приглашение создается только в проектном контексте.</p><div class="vr-p1-form-grid"><div><label class="form-label" for="inviteShortlistProject">Проект</label><select class="form-select" data-project-select="" id="inviteShortlistProject" name="project_id" required=""><option value="animation_teaser">Анимационный тизер</option><option value="game_north_port">Игра «Северный порт»</option></select></div><div><label class="form-label" for="inviteShortlistRole">Позиция / роль в проекте</label><select class="form-select" data-project-role-select="" id="inviteShortlistRole" name="project_role_id" required=""><option data-project="animation_teaser" value="lead_character">Главный персонаж — молодой голос</option><option data-project="animation_teaser" value="second_character">Второй персонаж — характерный голос</option><option data-project="game_north_port" value="npc_teen">NPC-подросток</option></select></div></div><div class="mt-3"><label class="form-label" for="inviteShortlistMessage">Комментарий</label><textarea class="form-control" id="inviteShortlistMessage" name="message" rows="3">Приглашаем на пробу по выбранной позиции.</textarea></div><div class="vr-p1-note mt-3" data-invite-summary="">Проверьте проект и позицию перед отправкой.</div><div class="vr-modal__actions"><button class="vr-button vr-button--primary" data-modal-close="" data-toast="Кандидат приглашен на выбранную позицию" type="button">Отправить приглашение</button><button class="vr-button vr-button--ghost" data-modal-close="" type="button">Отмена</button></div></div></div></main>
+</div>
+<footer class="vr-lk-footer"><div class="vr-container--wide">VoiceRoom · демонстрационный прототип · рабочий сценарий кастинга</div></footer>
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/forms.js"></script>
+<script src="assets/js/filters.js"></script>
+<script src="assets/js/p1.js"></script>
+</body>
+</html>

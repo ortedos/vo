@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="assets/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="assets/css/tokens.css" rel="stylesheet"/>
+<link href="assets/css/base.css" rel="stylesheet"/>
+<link href="assets/css/layout.css" rel="stylesheet"/>
+<link href="assets/css/components.css" rel="stylesheet"/>
+<link href="assets/css/pages.css" rel="stylesheet"/>
+<link href="assets/css/social.css" rel="stylesheet"/><link href="assets/css/responsive.css" rel="stylesheet"/>
+<link href="assets/css/p1.css" rel="stylesheet"/>
+<title>VoiceRoom — список проектов</title>
+</head>
+<body>
+<a class="vr-skip" href="#main">К основному содержимому</a>
+<header class="vr-lk-topbar">
+<div class="vr-container--wide vr-lk-topbar__inner">
+<a aria-label="VoiceRoom — дашборд" class="vr-logo" href="lk-dashboard.html"><img alt="" class="vr-logo__mark" src="assets/icons/vr-logo.svg"/><span class="vr-logo__text"><span class="vr-logo__name">VoiceRoom</span><span class="vr-logo__tagline">личный кабинет</span></span></a>
+<nav aria-label="Быстрые переходы " class="vr-lk-topbar__nav"><a class="vr-lk-topbar__public" href="index.html">Публичный сайт</a>
+<a href="lk-search.html">Поиск</a>
+<a href="lk-projects.html">Проекты</a><a href="lk-tasks.html">Задачи</a><a href="lk-responses.html">Отклики</a>
+<a href="lk-shortlist.html">Short-list</a>
+<a href="lk-audition.html">Проба</a>
+</nav>
+<div class="vr-lk-topbar__actions">
+
+<div class="vr-notifications" data-notifications="">
+<button aria-controls="p1NotificationsPopover" aria-expanded="false" aria-haspopup="dialog" class="vr-lk-notify" data-notifications-toggle="" type="button"><span aria-hidden="true">4</span><span class="visually-hidden">Открыть уведомления</span></button>
+<div aria-labelledby="p1NotificationsTitle" aria-modal="false" class="vr-notifications__popover" id="p1NotificationsPopover" role="dialog">
+<div class="vr-notifications__head"><strong id="p1NotificationsTitle">Уведомления</strong><a href="lk-notifications.html">Все</a></div>
+<a class="vr-notification-item" href="lk-audition.html"><span class="vr-status vr-status--warning">Проба</span><strong>Кандидат отправил ссылку на пробу</strong><small>Проверить до 12 мая</small></a>
+<a class="vr-notification-item" href="lk-shortlist.html"><span class="vr-status vr-status--info">Short-list</span><strong>3 кандидата ожидают решения</strong><small>Проект «Анимационный тизер»</small></a>
+</div>
+</div>
+<span class="vr-user-chip"><span class="vr-user-chip__avatar">ИТ</span><span>Игорь Тихонов</span></span>
+<a class="vr-button vr-button--ghost" href="login.html">Выйти</a>
+</div>
+</div>
+</header>
+<div class="vr-lk-layout vr-container--wide">
+<aside aria-label="Навигация личного кабинета" class="vr-lk-sidebar">
+<div class="vr-lk-sidebar__title">Рабочий сценарий</div><a class="vr-lk-sidebar__public" href="index.html"><span>Публичная часть сайта</span></a>
+<a class="" data-lk-nav="lk-dashboard.html" href="lk-dashboard.html"><span>Дашборд</span></a>
+<a class="" data-lk-nav="lk-profile-edit.html" href="lk-profile-edit.html"><span>Профиль</span></a>
+<a class="" data-lk-nav="lk-profile-demo.html" href="lk-profile-demo.html"><span>Демо / портфолио</span></a>
+<a class="" data-lk-nav="lk-profile-visibility.html" href="lk-profile-visibility.html"><span>Видимость</span></a>
+<a class="" data-lk-nav="lk-search.html" href="lk-search.html"><span>Поиск специалистов</span></a>
+<a class="" data-lk-nav="lk-specialist.html" href="lk-specialist.html"><span>Карточка специалиста</span></a>
+<a class="is-active" data-lk-nav="lk-projects.html" href="lk-projects.html"><span>Проекты</span></a><a data-lk-nav="lk-tasks.html" href="lk-tasks.html"><span>Задачи</span></a><a data-lk-nav="lk-responses.html" href="lk-responses.html"><span>Отклики</span></a>
+<a class="" data-lk-nav="lk-project.html" href="lk-project.html"><span>Карточка проекта</span></a>
+<a class="" data-lk-nav="lk-project-role.html" href="lk-project-role.html"><span>Роль в проекте</span></a>
+<a class="" data-lk-nav="lk-shortlist.html" href="lk-shortlist.html"><span>Short-list</span></a>
+<a class="" data-lk-nav="lk-audition.html" href="lk-audition.html"><span>Проба</span></a>
+<a class="" data-lk-nav="lk-invitations.html" href="lk-invitations.html"><span>Приглашения</span></a>
+</aside>
+<!-- component: voiceroom:project.list --><main class="vr-lk-main" id="main">
+
+<section class="vr-p1-page-head">
+<div><span class="vr-kicker">Проекты</span><h1 class="vr-section-title">Список проектов</h1><p class="vr-muted">Рабочий список проектов с фильтрацией, статусами и быстрым переходом в кастинг.</p></div>
+<div class="vr-p1-page-head__actions"><button class="vr-button vr-button--primary" data-modal-open="#createProjectModal" type="button">Создать проект</button></div>
+</section>
+<section class="vr-p1-metrics"><div class="vr-p1-metric"><strong>3</strong><span class="vr-muted">проекта</span></div><div class="vr-p1-metric"><strong>9</strong><span class="vr-muted">ролей</span></div><div class="vr-p1-metric"><strong>25</strong><span class="vr-muted">кандидатов</span></div><div class="vr-p1-metric"><strong>4</strong><span class="vr-muted">пробы</span></div></section>
+<section class="vr-card mb-4" data-p1-filter=""><div class="vr-p1-filter-grid"><div><label class="form-label" for="projectQ">Поиск</label><input class="form-control" data-p1-filter-field="" id="projectQ" name="q" placeholder="Название или организация" type="search"/></div><div><label class="form-label" for="projectStatus">Статус</label><select class="form-select" data-p1-filter-field="" id="projectStatus" name="status"><option value="">Все</option><option>Активен</option><option>Черновик</option><option>Приостановлен</option><option>Завершен</option></select></div><div><label class="form-label" for="projectType">Тип</label><select class="form-select" data-p1-filter-field="" id="projectType" name="type"><option value="">Любой</option><option>Анимация</option><option>Игра</option><option>Документальный проект</option></select></div><div><button class="vr-button vr-button--secondary w-100" data-p1-reset="" type="button">Сбросить · активных <span data-p1-active-count="">0</span></button></div></div></section>
+<div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3"><h2 class="h4 mb-0">Найдено проектов: <span data-p1-result-count="">3</span></h2><span class="vr-muted">Фильтрация по названию, статусу и типу</span></div>
+<!-- component: voiceroom:project.card -->
+<section class="vr-p1-table-wrap"><table class="vr-p1-table"><thead><tr><th>Проект</th><th>Статус</th><th>Роли</th><th>Кандидаты</th><th>Действия</th></tr></thead><tbody>
+<tr data-p1-card="" data-search="анимационный тизер студия северный звук активен анимация"><td><strong>Анимационный тизер</strong><div class="vr-muted">Студия «Северный звук»</div></td><td><span class="vr-status vr-status--success">Активен</span></td><td>4 роли</td><td>18 кандидатов</td><td><a class="vr-button vr-button--secondary" href="lk-project.html">Открыть</a></td></tr>
+<tr data-p1-card="" data-search="документальный цикл внутренний проект черновик документальный проект"><td><strong>Документальный цикл</strong><div class="vr-muted">Внутренний проект</div></td><td><span class="vr-status vr-status--draft">Черновик</span></td><td>2 роли</td><td>0 кандидатов</td><td><a class="vr-button vr-button--secondary" href="lk-project.html">Открыть</a></td></tr>
+<tr data-p1-card="" data-search="игровой трейлер game studio приостановлен игра"><td><strong>Игровой трейлер</strong><div class="vr-muted">Game studio</div></td><td><span class="vr-status vr-status--warning">Приостановлен</span></td><td>3 роли</td><td>7 кандидатов</td><td><a class="vr-button vr-button--secondary" href="lk-project.html">Открыть</a></td></tr>
+</tbody></table></section>
+<div class="vr-empty vr-p1-hidden mt-3" data-p1-empty=""><img alt="" src="assets/img/empty-state.svg"/><strong>Расширьте параметры проектов</strong><p class="vr-muted">Следующее действие: сбросить фильтры или создать новый проект.</p><button class="vr-button vr-button--primary" data-p1-reset="" type="button">Сбросить фильтры</button></div>
+<!-- /component: voiceroom:project.card -->
+<div class="vr-modal-backdrop" id="createProjectModal"><div aria-labelledby="createProjectTitle" aria-modal="true" class="vr-modal" role="dialog"><h2 class="h4" id="createProjectTitle">Создать проект</h2><div class="mb-3"><label class="form-label" for="projectTitleInput">Название</label><input class="form-control" id="projectTitleInput" name="title" required="" type="text"/></div><div class="mb-3"><label class="form-label" for="projectTypeInput">Тип проекта</label><select class="form-select" id="projectTypeInput" name="project_type_id" required=""><option>Анимация</option><option>Игра</option><option>Документальный проект</option></select></div><div class="vr-modal__actions"><button class="vr-button vr-button--primary" data-modal-close="" data-toast="Проект создан в прототипе" type="button">Создать</button><button class="vr-button vr-button--ghost" data-modal-close="" type="button">Отмена</button></div></div></div>
+</main>
+</div>
+<footer class="vr-lk-footer"><div class="vr-container--wide">VoiceRoom · демонстрационный прототип · рабочий сценарий кастинга</div></footer>
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/forms.js"></script>
+<script src="assets/js/filters.js"></script>
+<script src="assets/js/p1.js"></script>
+</body>
+</html>

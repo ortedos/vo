@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="assets/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="assets/css/tokens.css" rel="stylesheet"/>
+<link href="assets/css/base.css" rel="stylesheet"/>
+<link href="assets/css/layout.css" rel="stylesheet"/>
+<link href="assets/css/components.css" rel="stylesheet"/>
+<link href="assets/css/pages.css" rel="stylesheet"/>
+<link href="assets/css/social.css" rel="stylesheet"/><link href="assets/css/responsive.css" rel="stylesheet"/>
+<link href="assets/css/p1.css" rel="stylesheet"/>
+<title>VoiceRoom — роль в проекте</title>
+</head>
+<body>
+<a class="vr-skip" href="#main">К основному содержимому</a>
+<header class="vr-lk-topbar">
+<div class="vr-container--wide vr-lk-topbar__inner">
+<a aria-label="VoiceRoom — дашборд" class="vr-logo" href="lk-dashboard.html"><img alt="" class="vr-logo__mark" src="assets/icons/vr-logo.svg"/><span class="vr-logo__text"><span class="vr-logo__name">VoiceRoom</span><span class="vr-logo__tagline">личный кабинет</span></span></a>
+<nav aria-label="Быстрые переходы " class="vr-lk-topbar__nav"><a class="vr-lk-topbar__public" href="index.html">Публичный сайт</a>
+<a href="lk-search.html">Поиск</a>
+<a href="lk-projects.html">Проекты</a><a href="lk-tasks.html">Задачи</a><a href="lk-responses.html">Отклики</a>
+<a href="lk-shortlist.html">Short-list</a>
+<a href="lk-audition.html">Проба</a>
+</nav>
+<div class="vr-lk-topbar__actions">
+
+<div class="vr-notifications" data-notifications="">
+<button aria-controls="p1NotificationsPopover" aria-expanded="false" aria-haspopup="dialog" class="vr-lk-notify" data-notifications-toggle="" type="button"><span aria-hidden="true">4</span><span class="visually-hidden">Открыть уведомления</span></button>
+<div aria-labelledby="p1NotificationsTitle" aria-modal="false" class="vr-notifications__popover" id="p1NotificationsPopover" role="dialog">
+<div class="vr-notifications__head"><strong id="p1NotificationsTitle">Уведомления</strong><a href="lk-notifications.html">Все</a></div>
+<a class="vr-notification-item" href="lk-audition.html"><span class="vr-status vr-status--warning">Проба</span><strong>Кандидат отправил ссылку на пробу</strong><small>Проверить до 12 мая</small></a>
+<a class="vr-notification-item" href="lk-shortlist.html"><span class="vr-status vr-status--info">Short-list</span><strong>3 кандидата ожидают решения</strong><small>Проект «Анимационный тизер»</small></a>
+</div>
+</div>
+<span class="vr-user-chip"><span class="vr-user-chip__avatar">ИТ</span><span>Игорь Тихонов</span></span>
+<a class="vr-button vr-button--ghost" href="login.html">Выйти</a>
+</div>
+</div>
+</header>
+<div class="vr-lk-layout vr-container--wide">
+<aside aria-label="Навигация личного кабинета" class="vr-lk-sidebar">
+<div class="vr-lk-sidebar__title">Рабочий сценарий</div><a class="vr-lk-sidebar__public" href="index.html"><span>Публичная часть сайта</span></a>
+<a class="" data-lk-nav="lk-dashboard.html" href="lk-dashboard.html"><span>Дашборд</span></a>
+<a class="" data-lk-nav="lk-profile-edit.html" href="lk-profile-edit.html"><span>Профиль</span></a>
+<a class="" data-lk-nav="lk-profile-demo.html" href="lk-profile-demo.html"><span>Демо / портфолио</span></a>
+<a class="" data-lk-nav="lk-profile-visibility.html" href="lk-profile-visibility.html"><span>Видимость</span></a>
+<a class="" data-lk-nav="lk-search.html" href="lk-search.html"><span>Поиск специалистов</span></a>
+<a class="" data-lk-nav="lk-specialist.html" href="lk-specialist.html"><span>Карточка специалиста</span></a>
+<a class="" data-lk-nav="lk-projects.html" href="lk-projects.html"><span>Проекты</span></a><a data-lk-nav="lk-tasks.html" href="lk-tasks.html"><span>Задачи</span></a><a data-lk-nav="lk-responses.html" href="lk-responses.html"><span>Отклики</span></a>
+<a class="" data-lk-nav="lk-project.html" href="lk-project.html"><span>Карточка проекта</span></a>
+<a class="is-active" data-lk-nav="lk-project-role.html" href="lk-project-role.html"><span>Роль в проекте</span></a>
+<a class="" data-lk-nav="lk-shortlist.html" href="lk-shortlist.html"><span>Short-list</span></a>
+<a class="" data-lk-nav="lk-audition.html" href="lk-audition.html"><span>Проба</span></a>
+<a class="" data-lk-nav="lk-invitations.html" href="lk-invitations.html"><span>Приглашения</span></a>
+</aside>
+<!-- component: voiceroom:project.role --><!-- component: voiceroom:profile.list --><main class="vr-lk-main" id="main">
+
+<section class="vr-p1-page-head">
+<div><span class="vr-kicker">Управление ролью</span><h1 class="vr-section-title">Главный персонаж — молодой голос</h1><p class="vr-muted">Требования к роли, параметры голоса, кандидаты и переход в short-list.</p></div>
+<div class="vr-p1-page-head__actions"><a class="vr-button vr-button--primary" href="lk-search.html">Найти кандидатов</a><a class="vr-button vr-button--secondary" href="lk-shortlist.html">Открыть short-list</a></div>
+</section>
+<section class="vr-card mb-4" id="openRoleResponseBlock">
+<span class="vr-kicker">Открытая роль</span>
+<h2 class="h4">Роль принимает отклики специалистов</h2>
+<p class="vr-muted">Роль в проекте одновременно используется для поиска кандидатов, публикации задачи и коммуникации по откликам.</p>
+<div class="vr-action-row"><a class="vr-button vr-button--primary" href="lk-task.html">Открыть публичный вид роли</a><a class="vr-button vr-button--secondary" href="lk-responses.html">Смотреть отклики</a></div>
+</section>
+<section class="vr-p1-grid">
+<div class="vr-p1-panel-stack">
+<section class="vr-card"><h2 class="h4">Требования</h2><form action="#" data-prototype-form="" data-success="Роль в проекте сохранена" method="post" novalidate=""><div class="vr-p1-form-grid"><div><label class="form-label" for="roleTitle">Название роли</label><input class="form-control" id="roleTitle" name="title" required="" type="text" value="Главный персонаж — молодой голос"/></div><div><label class="form-label" for="roleProfessional">Профессиональная роль</label><select class="form-select" id="roleProfessional" name="professional_role_id" required=""><option>Актер озвучивания</option></select></div><div><label class="form-label" for="roleLanguage">Язык</label><select class="form-select" id="roleLanguage" name="language_id"><option>Русский</option></select></div><div><label class="form-label" for="roleGenre">Жанр</label><select class="form-select" id="roleGenre" name="genre_id"><option>Анимация</option></select></div><div><label class="form-label" for="roleVoice">Тип голоса</label><select class="form-select" id="roleVoice" name="voice_type_id"><option>Женский</option><option>Характерный</option></select></div><div><label class="form-label" for="roleAge">Возраст звучания</label><select class="form-select" id="roleAge" name="age_range_id"><option>Молодой 18–25</option></select></div></div><div class="mt-3"><label class="form-label" for="roleRequirements">Требования</label><textarea class="form-control" id="roleRequirements" name="requirements" required="" rows="4">Энергичная, эмоциональная подача. Нужна проба по короткой сцене до 12 мая.</textarea><div class="form-text" id="roleRequirementsHelp">Поля готовы к серверной обработке: есть id/name/label.</div></div><div class="vr-form-actions"><button class="vr-button vr-button--secondary" data-toast="Черновик роли сохранен" type="submit">Сохранить черновик</button><button class="vr-button vr-button--primary" data-toast="Роль обновлена" type="submit">Сохранить</button></div></form></section>
+<section class="vr-card">
+<h2 class="h4">Требования роли как поисковый запрос</h2>
+<p class="vr-muted">Роль в проекте должна превращаться в понятный поиск: кто нужен, для какой работы и что считается обязательным.</p>
+<div class="vr-search-criteria"><span>Актер озвучивания</span><span>Русский</span><span>Анимация</span><span>Женский голос</span><span>18–25</span><span>Мягкий / теплый тембр</span><span>Демо обязательно</span></div>
+<div class="vr-task-handoff mt-3"><strong>Следующий шаг</strong><ol><li>Открыть поиск специалистов с этими требованиями.</li><li>Сравнить 2–5 кандидатов.</li><li>Добавить выбранных в short-list этой роли.</li><li>Запросить пробу только у подходящих кандидатов.</li></ol></div>
+<div class="vr-form-actions"><a class="vr-button vr-button--primary" href="lk-search.html">Найти по требованиям роли</a><a class="vr-button vr-button--secondary" href="lk-shortlist.html">Открыть short-list роли</a></div>
+</section>
+<!-- component: voiceroom:shortlist.table -->
+<section class="vr-card"><h2 class="h4">Кандидаты по роли</h2><div class="vr-p1-table-wrap"><table class="vr-p1-table"><thead><tr><th>Кандидат</th><th>Статус</th><th>Совпадение</th><th>Действие</th></tr></thead><tbody><tr><td>Анна Смирнова</td><td><span class="vr-status vr-status--success">В short-list</span></td><td><div class="vr-p1-progress vr-p1-progress--90"><span class="vr-p1-progress__bar"></span></div></td><td><a class="vr-button vr-button--secondary" href="lk-shortlist.html">Открыть</a></td></tr><tr><td>Дмитрий Лебедев</td><td><span class="vr-status vr-status--info">Найден</span></td><td><div class="vr-p1-progress vr-p1-progress--60"><span class="vr-p1-progress__bar"></span></div></td><td><button class="vr-button vr-button--secondary" data-toast="Добавлено в short-list" type="button">Добавить</button></td></tr></tbody></table></div></section>
+<!-- /component: voiceroom:shortlist.table -->
+</div>
+<aside class="vr-p1-panel-stack"><section class="vr-card"><h2 class="h5">Статистика роли</h2><p class="vr-muted">8 найдено · 3 в short-list · 1 проба загружена</p></section><section class="vr-card"><h2 class="h5">Права</h2><p class="vr-muted">Запрос пробы доступен owner и casting_director. Editor редактирует роль; утверждение выполняют Owner или Casting director.</p></section></aside>
+</section>
+</main>
+</div>
+<footer class="vr-lk-footer"><div class="vr-container--wide">VoiceRoom · демонстрационный прототип · рабочий сценарий кастинга</div></footer>
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/forms.js"></script>
+<script src="assets/js/filters.js"></script>
+<script src="assets/js/p1.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="assets/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="assets/css/tokens.css" rel="stylesheet"/>
+<link href="assets/css/base.css" rel="stylesheet"/>
+<link href="assets/css/layout.css" rel="stylesheet"/>
+<link href="assets/css/components.css" rel="stylesheet"/>
+<link href="assets/css/pages.css" rel="stylesheet"/>
+<link href="assets/css/social.css" rel="stylesheet"/><link href="assets/css/responsive.css" rel="stylesheet"/>
+<link href="assets/css/p1.css" rel="stylesheet"/>
+<title>VoiceRoom — карточка проекта</title>
+</head>
+<body>
+<a class="vr-skip" href="#main">К основному содержимому</a>
+<header class="vr-lk-topbar">
+<div class="vr-container--wide vr-lk-topbar__inner">
+<a aria-label="VoiceRoom — дашборд" class="vr-logo" href="lk-dashboard.html"><img alt="" class="vr-logo__mark" src="assets/icons/vr-logo.svg"/><span class="vr-logo__text"><span class="vr-logo__name">VoiceRoom</span><span class="vr-logo__tagline">личный кабинет</span></span></a>
+<nav aria-label="Быстрые переходы " class="vr-lk-topbar__nav"><a class="vr-lk-topbar__public" href="index.html">Публичный сайт</a>
+<a href="lk-search.html">Поиск</a>
+<a href="lk-projects.html">Проекты</a><a href="lk-tasks.html">Задачи</a><a href="lk-responses.html">Отклики</a>
+<a href="lk-shortlist.html">Short-list</a>
+<a href="lk-audition.html">Проба</a>
+</nav>
+<div class="vr-lk-topbar__actions">
+
+<div class="vr-notifications" data-notifications="">
+<button aria-controls="p1NotificationsPopover" aria-expanded="false" aria-haspopup="dialog" class="vr-lk-notify" data-notifications-toggle="" type="button"><span aria-hidden="true">4</span><span class="visually-hidden">Открыть уведомления</span></button>
+<div aria-labelledby="p1NotificationsTitle" aria-modal="false" class="vr-notifications__popover" id="p1NotificationsPopover" role="dialog">
+<div class="vr-notifications__head"><strong id="p1NotificationsTitle">Уведомления</strong><a href="lk-notifications.html">Все</a></div>
+<a class="vr-notification-item" href="lk-audition.html"><span class="vr-status vr-status--warning">Проба</span><strong>Кандидат отправил ссылку на пробу</strong><small>Проверить до 12 мая</small></a>
+<a class="vr-notification-item" href="lk-shortlist.html"><span class="vr-status vr-status--info">Short-list</span><strong>3 кандидата ожидают решения</strong><small>Проект «Анимационный тизер»</small></a>
+</div>
+</div>
+<span class="vr-user-chip"><span class="vr-user-chip__avatar">ИТ</span><span>Игорь Тихонов</span></span>
+<a class="vr-button vr-button--ghost" href="login.html">Выйти</a>
+</div>
+</div>
+</header>
+<div class="vr-lk-layout vr-container--wide">
+<aside aria-label="Навигация личного кабинета" class="vr-lk-sidebar">
+<div class="vr-lk-sidebar__title">Рабочий сценарий</div><a class="vr-lk-sidebar__public" href="index.html"><span>Публичная часть сайта</span></a>
+<a class="" data-lk-nav="lk-dashboard.html" href="lk-dashboard.html"><span>Дашборд</span></a>
+<a class="" data-lk-nav="lk-profile-edit.html" href="lk-profile-edit.html"><span>Профиль</span></a>
+<a class="" data-lk-nav="lk-profile-demo.html" href="lk-profile-demo.html"><span>Демо / портфолио</span></a>
+<a class="" data-lk-nav="lk-profile-visibility.html" href="lk-profile-visibility.html"><span>Видимость</span></a>
+<a class="" data-lk-nav="lk-search.html" href="lk-search.html"><span>Поиск специалистов</span></a>
+<a class="" data-lk-nav="lk-specialist.html" href="lk-specialist.html"><span>Карточка специалиста</span></a>
+<a class="" data-lk-nav="lk-projects.html" href="lk-projects.html"><span>Проекты</span></a><a data-lk-nav="lk-tasks.html" href="lk-tasks.html"><span>Задачи</span></a><a data-lk-nav="lk-responses.html" href="lk-responses.html"><span>Отклики</span></a>
+<a class="is-active" data-lk-nav="lk-project.html" href="lk-project.html"><span>Карточка проекта</span></a>
+<a class="" data-lk-nav="lk-project-role.html" href="lk-project-role.html"><span>Роль в проекте</span></a>
+<a class="" data-lk-nav="lk-shortlist.html" href="lk-shortlist.html"><span>Short-list</span></a>
+<a class="" data-lk-nav="lk-audition.html" href="lk-audition.html"><span>Проба</span></a>
+<a class="" data-lk-nav="lk-invitations.html" href="lk-invitations.html"><span>Приглашения</span></a>
+</aside>
+<!-- component: voiceroom:project.card --><main class="vr-lk-main" id="main">
+
+<section class="vr-p1-page-head">
+<div><span class="vr-kicker">карточка проекта</span><h1 class="vr-section-title">Анимационный тизер</h1><p class="vr-muted">Центральная рабочая карточка проекта: обзор, роли, участники, комментарии и история.</p></div>
+<div class="vr-p1-page-head__actions"><a class="vr-button vr-button--primary" href="lk-project-role.html">Создать / открыть роль</a><button class="vr-button vr-button--secondary" data-modal-open="#projectCommentModal" type="button">Комментарий</button></div>
+</section>
+<section class="vr-grid vr-grid--2 mb-4" id="projectCommunicationBlock">
+<article class="vr-card"><span class="vr-kicker">Коммуникация</span><h2 class="h4">Обсуждение проекта</h2><div class="vr-thread"><div class="vr-thread__item"><strong>Игорь Тихонов</strong><p>Открываем роль главного персонажа для откликов и проб.</p></div><div class="vr-thread__item"><strong>Мария Волкова</strong><p>Добавила уточнение по адаптации диалогов.</p></div></div><a class="vr-button vr-button--secondary" href="lk-responses.html">Открыть отклики</a></article>
+<article class="vr-card"><span class="vr-kicker">Активность проекта</span><h2 class="h4">Что происходит сейчас</h2><ul class="vr-muted mb-0"><li>3 специалиста в short-list.</li><li>2 отклика ожидают решения.</li><li>1 проба готова к просмотру.</li></ul></article>
+</section>
+<nav aria-label="Разделы проекта" class="vr-tabs"><a class="vr-tab is-active" href="#project-overview">Обзор</a><a class="vr-tab" href="#project-roles">Роли</a><a class="vr-tab" href="#project-participants">Участники</a><a class="vr-tab" href="#project-comments">Комментарии</a><a class="vr-tab" href="#project-history">История</a></nav>
+<section class="vr-p1-grid">
+<div class="vr-p1-panel-stack">
+<section class="vr-card" id="project-overview"><div class="vr-p1-status-line"><span class="vr-status vr-status--success">Активен</span><span class="vr-status vr-status--info">Кастинг идет</span></div><div class="vr-p1-two-col mt-3"><div><strong>Организация</strong><p class="vr-muted">Студия «Северный звук»</p></div><div><strong>Дедлайн</strong><p class="vr-muted">20 мая 2026</p></div><div><strong>Языки</strong><p class="vr-muted">Русский, английский</p></div><div><strong>Жанр</strong><p class="vr-muted">Анимация, трейлер</p></div></div></section>
+<!-- component: voiceroom:project.card -->
+<section class="vr-card" id="project-roles"><h2 class="h4">Роли проекта</h2><div class="vr-p1-panel-stack"><article class="vr-p1-role-card"><div class="d-flex justify-content-between gap-2 flex-wrap"><strong>Главный персонаж — молодой голос</strong><span class="vr-status vr-status--success">Активна</span></div><p class="vr-muted mb-0">8 кандидатов · 3 в short-list · 1 проба загружена</p><div class="vr-action-row"><a class="vr-button vr-button--secondary" href="lk-project-role.html">Открыть роль</a><a class="vr-button vr-button--ghost" href="lk-shortlist.html">Short-list</a></div></article><article class="vr-p1-role-card"><div class="d-flex justify-content-between gap-2 flex-wrap"><strong>Второй персонаж — характерный голос</strong><span class="vr-status vr-status--draft">Черновик</span></div><p class="vr-muted mb-0">Заполните требования.</p><button class="vr-button vr-button--secondary" data-toast="Открыть черновик роли" type="button">Продолжить</button></article></div></section>
+<!-- /component: voiceroom:project.card -->
+<section class="vr-card" id="project-comments"><h2 class="h4">Комментарии</h2><div class="vr-p1-comment"><strong>Игорь Тихонов</strong><p class="vr-muted mb-0">Сначала закрываем главный голос, затем добавляем второстепенные роли.</p></div></section>
+</div>
+<aside class="vr-p1-panel-stack"><section class="vr-card" id="project-participants"><h2 class="h5">Участники</h2><p class="vr-muted">Owner: Игорь Тихонов<br/>Casting director: Екатерина Орлова<br/>Viewer: представитель студии</p></section><section class="vr-card" id="project-history"><h2 class="h5">История</h2><div class="vr-p1-timeline"><div class="vr-p1-timeline__item"><span class="vr-p1-timeline__dot">1</span><div><strong>Создан проект</strong><p class="vr-muted mb-0">04 мая</p></div></div><div class="vr-p1-timeline__item"><span class="vr-p1-timeline__dot">2</span><div><strong>Добавлена роль</strong><p class="vr-muted mb-0">04 мая</p></div></div><div class="vr-p1-timeline__item"><span class="vr-p1-timeline__dot">3</span><div><strong>Кандидат приглашен</strong><p class="vr-muted mb-0">05 мая</p></div></div></div></section></aside>
+</section>
+<div class="vr-modal-backdrop" id="projectCommentModal"><div aria-labelledby="projectCommentTitle" aria-modal="true" class="vr-modal" role="dialog"><h2 class="h4" id="projectCommentTitle">Комментарий проекта</h2><label class="form-label" for="projectCommentText">Текст</label><textarea class="form-control" id="projectCommentText" name="comment" required="" rows="3"></textarea><div class="vr-modal__actions mt-3"><button class="vr-button vr-button--primary" data-modal-close="" data-toast="Комментарий добавлен" type="button">Добавить</button><button class="vr-button vr-button--ghost" data-modal-close="" type="button">Отмена</button></div></div></div>
+</main>
+</div>
+<footer class="vr-lk-footer"><div class="vr-container--wide">VoiceRoom · демонстрационный прототип · рабочий сценарий кастинга</div></footer>
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/forms.js"></script>
+<script src="assets/js/filters.js"></script>
+<script src="assets/js/p1.js"></script>
+</body>
+</html>
