@@ -1,4 +1,4 @@
-# [PROJECT_NAME] Constitution
+# [VoiceRoom] Constitution
 <!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
 
 ## Core Principles
